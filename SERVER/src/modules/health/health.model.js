@@ -1,0 +1,88 @@
+import mongoose from "mongoose";
+
+const healthSchema = new mongoose.Schema(
+{
+    name:{
+        type:String,
+        required:true,
+        unique:true,
+        trim:true
+    },
+    slug:{
+        type:String,
+        required:true,
+        unique:true,
+        lowercase:true
+    },
+    category:{
+        type:mongoose.Schema.Types.ObjectId,
+        ref:"Category"
+    },
+    shortDescription:String,
+    description:String,
+    symptoms:[String],
+    causes:[String],
+    riskFactors:[String],
+    benefits:[String],
+    recommendedYoga:[
+        {
+            type:mongoose.Schema.Types.ObjectId,
+            ref:"YogaPose"
+        }
+    ],
+    pranayama:[String],
+    meditation:[String],
+    lifestyleTips:[String],
+    foodsToEat:[String],
+    foodsToAvoid:[String],
+    precautions:[String],
+    coverImage:String,
+    galleryImages:[String],
+    youtubeLinks:[String],
+    relatedBlogs:[
+        {
+            type:mongoose.Schema.Types.ObjectId,
+            ref:"Blog"
+        }
+    ],
+    faq:[
+        {
+            question:String,
+            answer:String
+        }
+    ],
+    metaTitle:String,
+    metaDescription:String,
+    metaKeywords:String,
+    canonicalUrl:String,
+    featured:{
+        type:Boolean,
+        default:false
+    },
+    status:{
+        type:String,
+        enum:["Draft","Published"],
+        default:"Draft"
+    },
+    views:{
+        type:Number,
+        default:0
+    },
+    isDeleted:{
+        type:Boolean,
+        default:false
+    },
+    createdBy:{
+        type:mongoose.Schema.Types.ObjectId,
+        ref:"User"
+    },
+    updatedBy:{
+        type:mongoose.Schema.Types.ObjectId,
+        ref:"User"
+    }
+},
+{
+    timestamps:true
+});
+
+export default mongoose.model("HealthCondition",healthSchema);

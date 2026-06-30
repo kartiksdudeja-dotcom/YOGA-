@@ -1,0 +1,107 @@
+.search-bar-container {
+  margin-bottom: var(--spacing-3xl);
+}
+
+.library-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: var(--spacing-2xl);
+}
+
+.library-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.library-image-wrapper {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+
+.library-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-normal);
+}
+
+.library-card:hover .library-image {
+  transform: scale(1.05);
+}
+
+.library-category {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background-color: var(--color-primary);
+  color: white;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.library-content {
+  padding: var(--spacing-xl);
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.library-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: var(--spacing-xs);
+}
+
+.library-title-row h3 {
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+.level-badge {
+  font-size: 0.7rem;
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.level-beginner { background-color: #d3f9d8; color: #2b8a3e; }
+.level-intermediate { background-color: #fff3bf; color: #e67700; }
+.level-all { background-color: #e7f5ff; color: #1864ab; }
+
+.english-name {
+  color: var(--color-primary);
+  font-style: italic;
+  font-size: 0.9rem;
+  margin-bottom: var(--spacing-md);
+  display: block;
+}
+
+.pose-benefit {
+  color: var(--color-text-light);
+  margin-bottom: var(--spacing-lg);
+  flex: 1;
+}
+
+.btn-full {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.mt-2xl {
+  margin-top: var(--spacing-2xl);
+}
+
+.no-results {
+  grid-column: 1 / -1;
+  padding: var(--spacing-3xl) 0;
+  color: var(--color-text-light);
+}

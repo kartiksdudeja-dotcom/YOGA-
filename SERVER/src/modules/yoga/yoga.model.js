@@ -1,0 +1,80 @@
+import mongoose from "mongoose";
+
+const yogaSchema = new mongoose.Schema({
+    name:{
+        type:String,
+        required:true,
+        unique:true,
+        trim:true
+    },
+    sanskritName:String,
+    englishName:String,
+    slug:{
+        type:String,
+        required:true,
+        unique:true
+    },
+    category:{
+        type:mongoose.Schema.Types.ObjectId,
+        ref:"Category"
+    },
+    difficulty:{
+        type:String,
+        enum:["Beginner","Intermediate","Advanced"],
+        default:"Beginner"
+    },
+    duration:Number,
+    calories:Number,
+    poseType:String,
+    bodyParts:[String],
+    description:String,
+    benefits:[String],
+    steps:[String],
+    precautions:[String],
+    contraindications:[String],
+    commonMistakes:[String],
+    breathingTechnique:String,
+    coverImage:String,
+    galleryImages:[String],
+    youtubeLinks:[String],
+    faq:[
+        {
+            question:String,
+            answer:String
+        }
+    ],
+    featured:{
+        type:Boolean,
+        default:false
+    },
+    status:{
+        type:String,
+        enum:["Draft","Published"],
+        default:"Draft"
+    },
+    views:{
+        type:Number,
+        default:0
+    },
+    metaTitle:String,
+    metaDescription:String,
+    metaKeywords:String,
+    canonicalUrl:String,
+    isDeleted:{
+        type:Boolean,
+        default:false
+    },
+    createdBy:{
+        type:mongoose.Schema.Types.ObjectId,
+        ref:"User"
+    },
+    updatedBy:{
+        type:mongoose.Schema.Types.ObjectId,
+        ref:"User"
+    }
+},
+{
+timestamps:true
+});
+
+export default mongoose.model("YogaPose",yogaSchema);

@@ -1,0 +1,89 @@
+.admin-page {
+  width: 100%;
+}
+
+.admin-page-header {
+  margin-bottom: 1.5rem;
+}
+
+.admin-page-header h1 {
+  margin-bottom: 0.5rem;
+  font-size: 2rem;
+}
+
+.admin-page-header p {
+  color: var(--color-text-light);
+}
+
+.admin-card {
+  background-color: white;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  padding: 1.5rem;
+}
+
+.table-responsive {
+  overflow-x: auto;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+.admin-table th,
+.admin-table td {
+  text-align: left;
+  padding: 1rem 0.75rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.admin-table th {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  font-weight: 700;
+  color: var(--color-text-light);
+}
+
+.admin-table tbody tr:hover {
+  background-color: #f8faf8;
+}
+
+.admin-loading,
+.admin-empty {
+  padding: 2rem;
+  text-align: center;
+  color: var(--color-text-light);
+}
+
+.admin-alert {
+  margin-bottom: 1rem;
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  font-size: 0.95rem;
+}
+
+.admin-alert.error {
+  background-color: #fff1f2;
+  color: #90a1a8;
+  border-color: #fecdd3;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--radius-full);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.badge-pill {
+  background-color: var(--color-secondary);
+  color: var(--color-primary-dark);
+}
