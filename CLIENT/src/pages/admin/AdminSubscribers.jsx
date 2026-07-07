@@ -9,7 +9,10 @@ const AdminSubscribers = () => {
   const [error, setError] = useState("");
   const navigate = useNavigate();
   const apiBase =
-    import.meta.env.VITE_API_URL || "http://localhost:5000/api/v1";
+    import.meta.env.VITE_API_URL ||
+    (import.meta.env.PROD
+      ? "https://yoga-1-ljfd.onrender.com/api/v1"
+      : "http://localhost:5000/api/v1");
 
   useEffect(() => {
     const fetchSubscribers = async () => {
