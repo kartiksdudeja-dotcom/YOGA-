@@ -37,14 +37,14 @@ const Blogs = () => {
   return (
     <div className="blogs-page animate-fade-in">
       <section className="page-header">
-        <div className="container text-center">
+        <div className="container-text-center">
           <h1>Trikaya Yoga Blog</h1>
           <p>Read inspiring stories, yoga tips and health insights.</p>
         </div>
       </section>
 
       <section className="section bg-light">
-        <div className="container">
+        <div className="container blog-section-container">
           {loading ? (
             <div className="blog-status">Loading blog posts...</div>
           ) : error ? (
