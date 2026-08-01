@@ -702,9 +702,9 @@ export default function App() {
     }
 
     const path = window.location.pathname.toLowerCase();
-    if (path === "/admin") {
+    if (path.startsWith("/admin")) {
       setActivePage("admin");
-    } else if (path === "/blogs") {
+    } else if (path.startsWith("/blogs")) {
       setActivePage("blogs");
     } else {
       setActivePage("home");
@@ -1447,7 +1447,8 @@ export default function App() {
         variants={staggerContainer}
         className="relative overflow-hidden mt-[100px]"
         style={{
-          height: "calc(100vh - 100px)",
+          minHeight: "calc(100vh - 100px)",
+          maxHeight: "900px",
           backgroundImage: 'url("/ChatGPT Image Jul 9, 2026, 07_54_41 AM.png")',
           backgroundSize: "cover",
           backgroundPosition: "center center",
@@ -1471,7 +1472,7 @@ export default function App() {
 
               <motion.h1
                 variants={fadeLeft}
-                className="mt-7 text-[2.8rem] sm:text-[4rem] md:text-[5.2rem] lg:text-[6.2rem] leading-[0.9] tracking-[-0.06em] text-white font-black break-words"
+                className="mt-7 text-[2.4rem] sm:text-[3.4rem] md:text-[4.4rem] lg:text-[5rem] leading-[0.95] tracking-[-0.04em] text-white font-black break-words"
                 style={{
                   fontFamily: "'Playfair Display', serif",
                   textShadow: "0 6px 18px rgba(0,0,0,0.32)",
@@ -1482,7 +1483,7 @@ export default function App() {
 
               <motion.p
                 variants={fadeRight}
-                className="mt-4 max-w-[760px] text-[0.98rem] sm:text-[1.15rem] md:text-[1.28rem] lg:text-[1.5rem] text-white/95 leading-[1.45]"
+                className="mt-4 max-w-[760px] text-[0.95rem] sm:text-[1.05rem] md:text-[1.15rem] lg:text-[1.3rem] text-white/95 leading-[1.45]"
                 style={{
                   fontFamily: "'Playfair Display', serif",
                   textShadow: "0 3px 10px rgba(0,0,0,0.3)",
