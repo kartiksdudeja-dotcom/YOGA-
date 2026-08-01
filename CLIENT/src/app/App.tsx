@@ -1451,35 +1451,40 @@ export default function App() {
           maxHeight: "900px",
           backgroundImage: 'url("/ChatGPT Image Jul 9, 2026, 07_54_41 AM.png")',
           backgroundSize: "cover",
-          backgroundPosition: "center center",
+          backgroundPosition: "900% center",
         }}
       >
         <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(0,0,0,0.08),rgba(0,0,0,0.12))]" />
 
         <div className="relative z-10 h-full max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid lg:grid-cols-2 h-full items-center">
+          <div className="grid lg:grid-cols-[42%_58%] h-full items-center">
             <motion.div
-              variants={staggerContainer}
-              className="max-w-[560px] w-full lg:pl-4"
-            >
-              <motion.span
-                variants={fadeLeft}
-                className="inline-flex items-center gap-2 px-4 py-2 bg-[#f1efe9]/80 text-[#2d352d] border border-white/30 text-[0.75rem] font-bold rounded-full tracking-[0.14em] uppercase shadow-sm backdrop-blur-sm"
-              >
-                <span className="text-base">✦</span>
-                Holistic Wellness Studio
-              </motion.span>
-
-              <motion.h1
+  variants={staggerContainer}
+  className="max-w-[560px] w-full lg:pl-12 xl:pl-20"
+>
+               <motion.h1
                 variants={fadeLeft}
                 className="mt-7 text-[2.4rem] sm:text-[3.4rem] md:text-[4.4rem] lg:text-[5rem] leading-[0.95] tracking-[-0.04em] text-white font-black break-words"
                 style={{
                   fontFamily: "'Playfair Display', serif",
                   textShadow: "0 6px 18px rgba(0,0,0,0.32)",
+                  marginBottom: "0.5rem",
+                  marginTop: "460px",
+                  marginRight: "10px",
                 }}
               >
                 Trikaya Yoga
               </motion.h1>
+              <motion.span
+                variants={fadeLeft}
+                className="inline-flex items-center gap-2 px-4 py-2 bg-[#f1efe9]/80 text-[#2d352d] border border-white/30 text-[0.75rem] font-bold rounded-full tracking-[0.14em] uppercase shadow-sm backdrop-blur-sm
+                margin-top: 20px"style={{ marginTop: "20px" }}
+              >
+                <span className="text-base">✦</span>
+                Holistic Wellness Studio
+              </motion.span>
+
+             
 
               <motion.p
                 variants={fadeRight}
