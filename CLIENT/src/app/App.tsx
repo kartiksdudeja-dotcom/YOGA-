@@ -98,9 +98,7 @@ const CLASSES = [
     tag: "For Schools",
     tagColor: "bg-accent text-accent-foreground",
     level: "All Levels",
-    duration: "45 min",
-    spots: 18,
-    price: "₹1,200",
+    
     desc: "Interactive yoga and mindfulness sessions for students to build focus, resilience, and healthy habits.",
   },
   {
@@ -110,9 +108,7 @@ const CLASSES = [
     tag: "Mindfulness",
     tagColor: "bg-primary text-primary-foreground",
     level: "Beginner",
-    duration: "60 min",
-    spots: 12,
-    price: "₹1,500",
+    
     desc: "Gentle yoga practices that cultivate calm, body awareness, and emotional balance.",
   },
   {
@@ -122,9 +118,7 @@ const CLASSES = [
     tag: "Pranayama",
     tagColor: "bg-secondary text-secondary-foreground",
     level: "Intermediate",
-    duration: "50 min",
-    spots: 14,
-    price: "₹1,400",
+   
     desc: "Breathing techniques and simple postures to steady the mind and improve concentration.",
   },
   {
@@ -134,9 +128,7 @@ const CLASSES = [
     tag: "Children",
     tagColor: "bg-foreground text-card",
     level: "Kids",
-    duration: "40 min",
-    spots: 20,
-    price: "₹1,100",
+   
     desc: "Age-appropriate yoga classes designed to boost confidence and teamwork.",
   },
   {
@@ -146,9 +138,7 @@ const CLASSES = [
     tag: "Family",
     tagColor: "bg-accent text-accent-foreground",
     level: "All Levels",
-    duration: "60 min",
-    spots: 10,
-    price: "₹2,000",
+   
     desc: "A nurturing session for parents and children to practice wellness together.",
   },
   {
@@ -159,8 +149,7 @@ const CLASSES = [
     tagColor: "bg-primary text-primary-foreground",
     level: "Advanced",
     duration: "75 min",
-    spots: 8,
-    price: "₹2,200",
+    
     desc: "Yoga therapy focused on posture, stress relief, and holistic wellbeing.",
   },
 ];
@@ -1337,7 +1326,7 @@ export default function App() {
   // ── Render: Home Page ──
   return (
     <div
-      className="min-h-screen bg-background text-foreground"
+      className="min-h-screen overflow-x-hidden bg-background text-foreground"
       style={{ fontFamily: "'Raleway', sans-serif" }}
     >
       <style>{`
@@ -1352,23 +1341,23 @@ export default function App() {
 
       {/* NAV */}
       <nav className="fixed top-0 left-0 right-0 z-50 bg-white shadow-sm border-b border-gray-200">
-        <div className="max-w-[1400px] mx-auto px-6 flex items-center justify-between h-[100px]">
-          <div className="flex items-center gap-3 min-w-[220px]">
+        <div className="max-w-[1400px] mx-auto px-4 sm:px-6 flex items-center justify-between h-[80px] md:h-[100px]">
+          <div className="flex items-center gap-3 min-w-0 flex-1 md:flex-none md:min-w-[220px]">
             <img
               src={logo}
               alt="Trikaya Yoga logo"
-              className="object-contain"
+              className="object-contain shrink-0"
               style={{ width: "52px", height: "52px" }}
             />
-            <div className="leading-none">
+            <div className="leading-none min-w-0">
               <div
-                className="text-[2.2rem] font-semibold text-[#c78d4d]"
+                className="text-[1.5rem] sm:text-[1.9rem] md:text-[2.2rem] font-semibold text-[#c78d4d]"
                 style={{ fontFamily: "'Playfair Display', serif", lineHeight: 1 }}
               >
                 Trikaya
               </div>
               <div
-                className="text-[0.72rem] tracking-[0.08em] text-[#7a5a3d] uppercase mt-1"
+                className="text-[0.58rem] sm:text-[0.68rem] md:text-[0.72rem] tracking-[0.08em] text-[#7a5a3d] uppercase mt-1 whitespace-nowrap"
                 style={{ fontFamily: "'Noto Sans Devanagari', 'Mangal', serif" }}
               >
                 स्वास्थ्ये सर्वधर्माणाम्
@@ -1407,13 +1396,13 @@ export default function App() {
             })}
           </div>
 
-          <div className="hidden md:flex items-center justify-end min-w-[220px]">
+          <div className="hidden md:flex items-center justify-end md:min-w-[220px]">
             <button
               onClick={() => {
                 setMenuOpen(false);
                 openBookingModal();
               }}
-              className="h-[52px] px-7 bg-[#c77d4a] text-white text-[1.02rem] font-semibold rounded-full shadow-[0_10px_20px_rgba(199,125,74,0.25)] hover:opacity-95 transition-opacity"
+              className="h-[52px] px-7 bg-[#c77d4a] text-white text-[1.02rem] font-semibold rounded-full shadow-[0_10px_20px_rgba(199,125,74,0.25)] hover:opacity-95 transition-opacity whitespace-nowrap"
             >
               Book a Session
             </button>
@@ -1466,11 +1455,11 @@ export default function App() {
       >
         <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(0,0,0,0.08),rgba(0,0,0,0.12))]" />
 
-        <div className="relative z-10 h-full max-w-[1400px] mx-auto px-8">
+        <div className="relative z-10 h-full max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 h-full items-center">
             <motion.div
               variants={staggerContainer}
-              className="max-w-[560px] lg:pl-4"
+              className="max-w-[560px] w-full lg:pl-4"
             >
               <motion.span
                 variants={fadeLeft}
@@ -1482,7 +1471,7 @@ export default function App() {
 
               <motion.h1
                 variants={fadeLeft}
-                className="mt-7 text-[4.1rem] md:text-[5.2rem] lg:text-[6.2rem] leading-[0.9] tracking-[-0.06em] text-white font-black"
+                className="mt-7 text-[2.8rem] sm:text-[4rem] md:text-[5.2rem] lg:text-[6.2rem] leading-[0.9] tracking-[-0.06em] text-white font-black break-words"
                 style={{
                   fontFamily: "'Playfair Display', serif",
                   textShadow: "0 6px 18px rgba(0,0,0,0.32)",
@@ -1493,7 +1482,7 @@ export default function App() {
 
               <motion.p
                 variants={fadeRight}
-                className="mt-4 max-w-[760px] text-[1.05rem] md:text-[1.28rem] lg:text-[1.5rem] text-white/95 leading-[1.45]"
+                className="mt-4 max-w-[760px] text-[0.98rem] sm:text-[1.15rem] md:text-[1.28rem] lg:text-[1.5rem] text-white/95 leading-[1.45]"
                 style={{
                   fontFamily: "'Playfair Display', serif",
                   textShadow: "0 3px 10px rgba(0,0,0,0.3)",
@@ -1510,7 +1499,7 @@ export default function App() {
                   whileHover={{ scale: 1.05, y: -3 }}
                   whileTap={{ scale: 0.98 }}
                   onClick={() => handleNav("classes")}
-                  className="group flex items-center justify-center gap-2 px-8 h-14 bg-[#c77d4a] text-white font-bold rounded-full hover:shadow-xl transition-all duration-300 whitespace-nowrap"
+                  className="group flex items-center justify-center gap-2 px-6 sm:px-8 h-14 bg-[#c77d4a] text-white font-bold rounded-full hover:shadow-xl transition-all duration-300 whitespace-nowrap w-full sm:w-auto"
                   style={{ boxShadow: "0 20px 40px rgba(199,125,74,0.25)" }}
                 >
                   Explore Classes
@@ -1520,7 +1509,7 @@ export default function App() {
                   whileHover={{ scale: 1.05, y: -3 }}
                   whileTap={{ scale: 0.98 }}
                   onClick={() => setActivePage("blogs")}
-                  className="flex items-center justify-center gap-2 px-8 h-14 bg-white/10 text-white font-bold border border-white/30 rounded-full hover:bg-white/15 hover:border-white/50 transition-all duration-300 backdrop-blur-md whitespace-nowrap"
+                  className="flex items-center justify-center gap-2 px-6 sm:px-8 h-14 bg-white/10 text-white font-bold border border-white/30 rounded-full hover:bg-white/15 hover:border-white/50 transition-all duration-300 backdrop-blur-md whitespace-nowrap w-full sm:w-auto"
                 >
                   <BookOpen size={18} /> Read Blog
                 </motion.button>
