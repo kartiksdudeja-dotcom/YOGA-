@@ -16,22 +16,22 @@ const Navbar = () => {
         </Link>
 
         <div className={`nav-links ${isOpen ? "active" : ""}`}>
-          <Link to="/" onClick={() => setIsOpen(false)}>
+          <Link to="/#home" onClick={() => setIsOpen(false)}>
             Home
           </Link>
-          <Link to="/about" onClick={() => setIsOpen(false)}>
+          <Link to="/#about" onClick={() => setIsOpen(false)}>
             About Us
           </Link>
-          <Link to="/blogs" onClick={() => setIsOpen(false)}>
+          <Link to="/#blogs" onClick={() => setIsOpen(false)}>
             Blogs
           </Link>
-          <Link to="/conditions" onClick={() => setIsOpen(false)}>
+          <Link to="/#conditions" onClick={() => setIsOpen(false)}>
             Health Conditions
           </Link>
-          <Link to="/library" onClick={() => setIsOpen(false)}>
+          <Link to="/#library" onClick={() => setIsOpen(false)}>
             Yoga Library
           </Link>
-          <Link to="/contact" onClick={() => setIsOpen(false)}>
+          <Link to="/#contact" onClick={() => setIsOpen(false)}>
             Contact
           </Link>
           <Link

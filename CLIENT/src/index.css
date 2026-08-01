@@ -7,19 +7,19 @@
   --color-secondary-dark: #b7e4c7;
   --color-accent: #d4a373;
   --color-accent-light: #e9edc9;
-  
+
   --color-text: #2b2d42;
   --color-text-light: #6c757d;
   --color-bg: #f9fbf9;
   --color-surface: #ffffff;
-  
+
   --color-border: #e9ecef;
   --color-error: #ef233c;
   --color-success: #38b000;
 
   /* Typography */
-  --font-family-base: 'Inter', system-ui, -apple-system, sans-serif;
-  --font-family-heading: 'Outfit', system-ui, -apple-system, sans-serif;
+  --font-family-base: "Inter", system-ui, -apple-system, sans-serif;
+  --font-family-heading: "Outfit", system-ui, -apple-system, sans-serif;
 
   /* Spacing */
   --spacing-xs: 0.25rem;
@@ -38,10 +38,12 @@
   --radius-full: 9999px;
 
   /* Shadows */
-  --shadow-sm: 0 1px 2px rgba(0,0,0,0.05);
-  --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -1px rgba(0,0,0,0.06);
-  --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05);
-  
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md:
+    0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg:
+    0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+
   /* Transitions */
   --transition-fast: 150ms ease-in-out;
   --transition-normal: 300ms ease-in-out;
@@ -53,7 +55,8 @@
   padding: 0;
 }
 
-html, body {
+html,
+body {
   font-family: var(--font-family-base);
   color: var(--color-text);
   background-color: var(--color-bg);
@@ -62,7 +65,12 @@ html, body {
   scroll-behavior: smooth;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: var(--font-family-heading);
   font-weight: 700;
   line-height: 1.2;
@@ -85,6 +93,17 @@ a:hover {
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 var(--spacing-md);
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+  padding-top: 80px;
 }
 
 .section {
@@ -148,7 +167,9 @@ a:hover {
   border-radius: var(--radius-md);
   font-family: var(--font-family-base);
   font-size: 1rem;
-  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+  transition:
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast);
 }
 
 .form-input:focus {
@@ -163,7 +184,9 @@ a:hover {
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-md);
   overflow: hidden;
-  transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+  transition:
+    transform var(--transition-normal),
+    box-shadow var(--transition-normal);
 }
 
 .card:hover {
@@ -173,15 +196,25 @@ a:hover {
 
 /* Gradients */
 .gradient-text {
-  background: linear-gradient(135deg, var(--color-primary), var(--color-primary-light));
+  background: linear-gradient(
+    135deg,
+    var(--color-primary),
+    var(--color-primary-light)
+  );
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 /* Animations */
 @keyframes fadeIn {
-  from { opacity: 0; transform: translateY(20px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .animate-fade-in {
@@ -192,7 +225,11 @@ a:hover {
 .hero-section {
   position: relative;
   padding: calc(var(--spacing-3xl) * 1.5) 0 var(--spacing-3xl) 0;
-  background: linear-gradient(135deg, var(--color-secondary) 0%, var(--color-bg) 100%);
+  background: linear-gradient(
+    135deg,
+    var(--color-secondary) 0%,
+    var(--color-bg) 100%
+  );
   overflow: hidden;
 }
 

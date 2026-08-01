@@ -7,14 +7,14 @@ export const siteContent = {
       "The Trikaya Yoga Program integrates the three pillars of existence—body, mind, and soul. We empower school children and adults to adopt lifelong healthy habits, fostering emotional stability, clarity, and physical wellness.",
     buttonPrimary: "Book Consultation",
     buttonSecondary: "Our Journey",
-    image: "/pdf-images/img_p4_1.png",
+    image: "/pdf-images/img_p3_1.png",
     badgeTitle: "Certified",
     badgeSubtitle: "Yoga Therapists",
   },
   stats: [
-    { value: "575+", label: "Students Impacted" },
-    { value: "5+", label: "Institutions Reached" },
-    { value: "120+", label: "Sessions Delivered" },
+    { value: "2000+", label: "Students Impacted" },
+    { value: "2+ Years", label: "Yoga Teaching Experience" },
+    { value: "1400+ Hrs", label: "Total Teaching Hours" },
   ],
   programSummary: {
     title: "Trikaya Yoga Program",

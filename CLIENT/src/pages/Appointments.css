@@ -1,42 +1,227 @@
-.booking-container {
+.booking-hero {
+  padding: calc(var(--spacing-3xl) + 1rem) 0 var(--spacing-3xl) 0;
+}
+
+.header-grid {
   display: grid;
-  grid-template-columns: 1fr 1.5fr;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: var(--spacing-3xl);
+  align-items: center;
+}
+
+.eyebrow {
+  display: inline-flex;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.85rem;
+  color: var(--color-primary);
+  margin-bottom: var(--spacing-sm);
+}
+
+.booking-hero h1 {
+  font-size: clamp(2.75rem, 4vw, 4.5rem);
+  line-height: 1.03;
+  margin-bottom: var(--spacing-lg);
+}
+
+.booking-hero p {
+  font-size: 1.05rem;
+  max-width: 38rem;
+  color: var(--color-text-light);
+}
+
+.hero-card {
+  padding: var(--spacing-2xl);
+  border: 1px solid rgba(45, 106, 79, 0.12);
+  background: linear-gradient(180deg, #ffffff 0%, #f7faf5 100%);
+}
+
+.hero-card-top h2 {
+  margin-bottom: var(--spacing-sm);
+}
+
+.hero-card-top p {
+  color: var(--color-text-light);
+  margin-bottom: var(--spacing-lg);
+}
+
+.hero-card-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: var(--spacing-md) 0;
+  border-top: 1px solid rgba(45, 106, 79, 0.1);
+}
+
+.hero-card-stat strong {
+  font-size: 1.25rem;
+  color: var(--color-primary-dark);
+}
+
+.hero-card-stat span {
+  color: var(--color-text-light);
+  font-size: 0.95rem;
+}
+
+.booking-shell {
+  display: grid;
+  grid-template-columns: 1.55fr 0.9fr;
   gap: var(--spacing-3xl);
 }
 
-.booking-info h2 {
-  font-size: 2rem;
-  margin-bottom: var(--spacing-md);
+.booking-card {
+  padding: 0;
+  overflow: hidden;
 }
 
-.booking-info p {
-  color: var(--color-text-light);
-  margin-bottom: var(--spacing-lg);
-  font-size: 1.1rem;
+.stepper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  background-color: var(--color-surface);
 }
 
-.benefits-list {
-  list-style: none;
-  margin-bottom: var(--spacing-2xl);
-}
-
-.benefits-list li {
-  display: flex;
+.step {
+  display: grid;
+  grid-template-columns: auto 1fr;
   align-items: center;
   gap: var(--spacing-sm);
-  margin-bottom: var(--spacing-sm);
-  font-size: 1.05rem;
-  font-weight: 500;
+  padding: var(--spacing-md);
+  font-size: 0.9rem;
+  color: var(--color-text-light);
 }
 
-.text-primary {
+.step.active {
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.step-number {
+  width: 2rem;
+  height: 2rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+.booking-card-body {
+  padding: var(--spacing-2xl);
+}
+
+.booking-card-header {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--spacing-2xl);
+  align-items: flex-start;
+  margin-bottom: var(--spacing-xl);
+}
+
+.booking-card-header h2 {
+  margin: 0;
+}
+
+.booking-card-tag {
+  background-color: rgba(45, 106, 79, 0.08);
+  color: var(--color-primary-dark);
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-full);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.booking-form {
+  display: grid;
+  gap: var(--spacing-lg);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-lg);
+}
+
+.form-group {
+  display: grid;
+  gap: var(--spacing-xs);
+}
+
+.form-input {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background-color: #fff;
+}
+
+.input-with-icon {
+  position: relative;
+}
+
+.input-icon {
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
   color: var(--color-primary);
 }
 
+.input-with-icon input,
+.input-with-icon select,
+.input-with-icon textarea {
+  padding-left: 3rem;
+}
+
+textarea.form-input {
+  min-height: 140px;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-md);
+  flex-wrap: wrap;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--color-primary);
+  border: 2px solid var(--color-primary);
+}
+
+.btn-outline:disabled,
+.btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.aside-card,
 .contact-card {
-  padding: var(--spacing-xl);
-  background-color: var(--color-secondary);
-  border: none;
+  padding: var(--spacing-2xl);
+  border: 1px solid rgba(45, 106, 79, 0.12);
+}
+
+.aside-list {
+  list-style: none;
+  padding: 0;
+  margin: var(--spacing-md) 0 0;
+  display: grid;
+  gap: var(--spacing-md);
+}
+
+.aside-list li::before {
+  content: "•";
+  color: var(--color-primary);
+  display: inline-block;
+  width: 1rem;
+}
+
+.contact-card {
+  background-color: #f8fff6;
 }
 
 .contact-card h3 {
@@ -49,24 +234,6 @@
   gap: var(--spacing-sm);
   margin-top: var(--spacing-md);
   font-weight: 500;
-  color: var(--color-primary-dark);
-}
-
-.booking-form-wrapper {
-  padding: var(--spacing-2xl);
-}
-
-.mb-md {
-  margin-bottom: var(--spacing-lg);
-  border-bottom: 2px solid var(--color-secondary);
-  padding-bottom: var(--spacing-sm);
-  display: inline-block;
-}
-
-.form-row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: var(--spacing-lg);
 }
 
 .alert {
@@ -82,15 +249,55 @@
   border: 1px solid #b2f2bb;
 }
 
-@media (max-width: 992px) {
-  .booking-container {
+.alert-error {
+  background-color: #ffe3d8;
+  color: #b34012;
+  border: 1px solid #fcc7b3;
+}
+
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--spacing-lg);
+}
+
+.review-grid strong {
+  display: block;
+  margin-bottom: var(--spacing-xs);
+  color: var(--color-primary-dark);
+}
+
+.confirmation-panel {
+  text-align: center;
+  padding: var(--spacing-2xl) 0;
+}
+
+.confirmation-panel h3 {
+  margin-bottom: var(--spacing-md);
+}
+
+@media (max-width: 1024px) {
+  .header-grid,
+  .booking-shell {
     grid-template-columns: 1fr;
+  }
+
+  .booking-card-header {
+    flex-direction: column;
+    align-items: stretch;
   }
 }
 
-@media (max-width: 576px) {
+@media (max-width: 768px) {
+  .stepper {
+    grid-template-columns: 1fr;
+  }
+
   .form-row {
     grid-template-columns: 1fr;
-    gap: 0;
+  }
+
+  .review-grid {
+    grid-template-columns: 1fr;
   }
 }

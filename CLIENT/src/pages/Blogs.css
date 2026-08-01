@@ -16,19 +16,10 @@
 .blogs-grid {
   display: grid;
   gap: 1.5rem;
-  width: 1%;
   grid-template-columns: repeat(auto-fit, minmax(320px, 420px));
   justify-content: start;
-  justify-items: start;
-  grid-auto-flow: row;
-  max-width: none;
-  margin: 0;
-}
-
-.blog-section-container {
-  padding-left: 0;
-  padding-right: 0;
-  margin: 3rem auto 0;
+  max-width: 1160px;
+  margin: 0 auto;
 }
 
 .blog-card {
@@ -43,8 +34,8 @@
     box-shadow 0.2s ease;
   box-shadow: none;
   width: 100%;
-  margin: 0;
-  max-width: none;
+  max-width: 420px;
+  margin: 0 auto;
 }
 
 .blog-card:hover {
@@ -108,11 +99,4 @@
 .blog-author,
 .blog-date {
   display: inline-block;
-}
-
-.container-text-center {
-  text-align: center;
-  margin: 32px auto;
-  max-width: 800px;
-  color: white;
 }
